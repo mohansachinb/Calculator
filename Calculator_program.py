@@ -35,14 +35,14 @@ def Equals():
 
 
 # ---------------- Window ---------------- #
-root = Tk()
-root.title("Calculator")
-root.geometry("500x900")
-root.configure(bg="#1b1b1b")
-root.resizable(False, False)
+window = Tk()
+window.title("Calculator")
+window.geometry("500x900")
+window.configure(bg="#1b1b1b")
+window.resizable(False, False)
 
 display = Label(
-    root,
+    window,
     text="0",
     bg="#1b1b1b",
     fg="white",
@@ -52,7 +52,7 @@ display = Label(
 )
 display.pack(fill=X, pady=20)
 
-frame = Frame(root, bg="#1b1b1b")
+frame = Frame(window, bg="#1b1b1b")
 frame.pack()
 
 # ---------------- Style ---------------- #
@@ -149,4 +149,4 @@ create(".",4,2,lambda:button_press("."))
 for i in range(4):
     frame.grid_columnconfigure(i, weight=1)
 
-root.mainloop()
+window.mainloop()
